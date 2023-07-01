@@ -46,3 +46,5 @@ app.*.map.json
 /released_apks
 
 *.env
+config.bat
+node_modules
